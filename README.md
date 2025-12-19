@@ -1,8 +1,8 @@
-# 👋 Hi there, I'm Endricho Folabessy!
+# I'm Endricho Folabessy!
 
 Welcome to my GitHub profile! I’m a passionate and dedicated Informatics Engineering graduate from STMIK Pontianak. Here you’ll find a showcase of my journey in software development, featuring my favorite projects and the technologies I love working with.
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 Check out my pinned repositories for the work I’m most proud of:
 
@@ -20,7 +20,7 @@ Check out my pinned repositories for the work I’m most proud of:
 
 - ...and more on my profile!
 
-## 🛠️ Top Skills & Tech Stacks
+## Top Skills & Tech Stacks
 
 - PHP & Laravel
 - JavaScript & TypeScript
@@ -28,15 +28,9 @@ Check out my pinned repositories for the work I’m most proud of:
 - MySQL
 - Git & GitHub
 
-## 👨‍💻 Professional Summary
+## Professional Summary
 
 Informatics Engineering graduate from STMIK Pontianak specializing in web full-stack development (Laravel, Next.js). Experienced as a Computer Laboratory Assistant, responsible for the technical and operational management of the lab and successfully mentoring over 50 students in programming assignments. Eager to leverage analytical and technical skills in a professional career and contribute to impactful projects.
-
-## 📈 GitHub Stats
-
-![WageFolabessy's GitHub Stats](https://github-readme-stats.vercel.app/api?username=WageFolabessy&show_icons=true&hide_title=true&count_private=true&theme=github_dark)
-![github contribution grid snake animation](https://raw.githubusercontent.com/WageFolabessy/snk/refs/heads/output/github-contribution-grid-snake.svg)
----
 
 ## 📫 Let’s Connect!
 
@@ -46,4 +40,4 @@ Informatics Engineering graduate from STMIK Pontianak specializing in web full-s
 
 ---
 
-Thank you for stopping by! 🚀
+Thank you!
