@@ -1,24 +1,6 @@
 # I'm Endricho Folabessy!
 
-Welcome to my GitHub profile! I’m a passionate and dedicated Informatics Engineering graduate from STMIK Pontianak. Here you’ll find a showcase of my journey in software development, featuring my favorite projects and the technologies I love working with.
-
-##  Featured Projects
-
-Check out my pinned repositories for the work I’m most proud of:
-
-- **[Church Information System](https://github.com/WageFolabessy/gpib_siloam_pontianak)**:  
-  A Laravel-based church information system that provides spiritual reflections, worship schedules, church bulletin archives, worship guides, church information, and interactive features such as live chat, text-to-speech (TTS) accessibility, and voice navigation.
-
-- **[Online Clothing Store RESTful API](https://github.com/WageFolabessy/toko-online-as-denim)**:  
-  A RESTful API for an online clothing store built with Laravel, featuring product search with Elasticsearch, Midtrans payment integration, shipping cost calculation using RajaOngkir, and token-based authentication with Laravel Sanctum.
-
-- **[Online Clothing Store Customer Frontend](https://github.com/WageFolabessy/toko-online-as-denim-site-user)**:  
-  An e-commerce website built with React for selling high-quality secondhand clothes, equipped with a shopping cart, Midtrans payment system, order management, and a user dashboard.
-
-- **[Online Clothing Store Admin Frontend](https://github.com/WageFolabessy/toko-online-as-denim-admin-user)**:  
-  An admin dashboard for the e-commerce website built with React.js, providing product, category, order, shipping, user, and sales report management with a responsive interface using Tailwind CSS.
-
-- ...and more on my profile!
+Here you’ll find a showcase of my journey in software development, featuring my favorite projects and the technologies I love working with.
 
 ## Top Skills & Tech Stacks
 
@@ -35,7 +17,7 @@ Informatics Engineering graduate from STMIK Pontianak specializing in web full-s
 ## Connect with me!
 
 - [LinkedIn](https://www.linkedin.com/in/endricho-folabessy/)
-- [Personal Website](https://www.efolabessy.app/)
+- [Personal Website](https://www.eproject.tech/)
 - [Personal Email](mailto:richofolabessy@gmail.com)
 
 ---
